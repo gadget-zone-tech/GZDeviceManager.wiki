@@ -9,6 +9,6 @@ Python is an interpretter that runs the software you download in the next step. 
 ## Install GZDeviceManager itself
 You can download the latest release of GZDeviceManager [here](https://github.com/gadget-zone-tech/GZDeviceManager/releases). To install the GZDeviceManager follow these steps:
 1. Unzip the downloaded zip file.
-2. Open a Windows command line by pressing <kbd>&#8862; Win</kbd>+<kbd>Ctrl</kbd>
-
-The software itslef is installed via a script called _install.bat_.
+2. Open a Windows command line by pressing <kbd>&#8862; Win</kbd>+<kbd>R</kbd>, type _cmd_ into the prompt and press <kbd>Enter</kbd>.
+3. Drag and drop _install.bat_ file from unzipped filder onto the command line window and press <kbd>Enter</kbd>.
+4. Once the the installation completes press <kbd>Enter</kbd> and close the command line window.
