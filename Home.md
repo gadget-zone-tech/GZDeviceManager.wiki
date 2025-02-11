@@ -11,4 +11,7 @@ You can download the latest release of GZDeviceManager [here](https://github.com
 1. Unzip the downloaded zip file.
 2. Open a Windows command line by pressing <kbd>&#8862; Win</kbd>+<kbd>R</kbd>, typing _cmd_ into the prompt and pressing <kbd>Enter</kbd>.
 3. Drag and drop _install.bat_ file from unzipped filder onto the command line window and press <kbd>Enter</kbd>.
-4. Once the the installation completes press <kbd>Enter</kbd> and close the command line window.
+4. Once the the installation completes press <kbd>Enter</kbd> and close the command line window. GZDeviceManager will start automaticaly upon computer startup.
+
+# Basic operation
+When the GZDeviceManager is running you can see the following icon in your task bars "notification area":
